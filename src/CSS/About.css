@@ -1,0 +1,133 @@
+/* About Page */
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f8f9fa;
+  color: #333;
+}
+
+.about {
+  text-align: center;
+}
+
+/* Hero Section */
+.about-hero {
+  background: white;
+  color: black;
+  padding: 60px 20px;
+}
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+}
+
+/* About Content */
+.about-content {
+  padding: 60px 20px;
+  background: grey;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.about-content h2 {
+  color: black;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  max-width: 800px;
+  margin: 10px auto;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  background: #f1f3f5;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+/* Mission & Vision */
+.mission {
+  padding: 60px 20px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.mission-box {
+  background: white;
+  border: 2px solid black;
+  padding: 25px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.mission-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.mission-box p {
+  font-size: 1.1rem;
+}
+
+/* Facilities */
+.facilities {
+  padding: 60px 20px;
+  background: grey;
+}
+
+.facilities h2 {
+  color: black;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.facilities ul {
+  list-style: none;
+  padding: 0;
+  max-width: 600px;
+  margin: auto;
+}
+
+.facilities li {
+  color: black;
+  font-size: 1.3rem;
+  margin: 10px 0;
+  background: #f1f3f5;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+
+  .about-content p {
+    font-size: 1rem;
+  }
+
+  .mission {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mission-box {
+    width: 80%;
+  }
+}

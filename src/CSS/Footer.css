@@ -1,0 +1,135 @@
+.footer {
+  background-color: #0d1b2a;
+  color: white;
+  padding: 40px;
+  font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-section {
+  flex: 1 1 220px;
+  min-width: 220px;
+}
+
+.footer-section h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #00b4d8;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s, transform 0.3s;
+  display: inline-block;
+  padding: 5px 0;
+}
+
+.footer-section ul li a:hover {
+  color: #00b4d8;
+  transform: translateX(5px);
+}
+
+/* Contact info styling */
+.footer-phone,
+.footer-section p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+.footer-phone a,
+.footer-section p a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.footer-phone a:hover,
+.footer-section p a:hover {
+  color: #00b4d8;
+  transform: translateX(5px);
+}
+
+/* Social icons */
+.footer-icons {
+  display: flex;
+  gap: 18px;
+  justify-content: flex-start;
+  margin-top: 10px;
+}
+
+.footer-icon {
+  font-size: 28px;
+  color: white;
+  transition: transform 0.3s, color 0.3s;
+  cursor: pointer;
+}
+
+.footer-icon:hover {
+  transform: scale(1.25);
+  color: #00b4d8;
+}
+
+/* Brand hover colors */
+.footer-icon.facebook:hover {
+  color: #1877f2; /* Facebook blue */
+}
+
+.footer-icon.instagram:hover {
+  color: #e1306c; /* Instagram pink */
+}
+
+.footer-icon.whatsapp:hover {
+  color: #25d366; /* WhatsApp green */
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #1a2c42;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    margin-bottom: 30px;
+  }
+
+  .footer-section ul li a {
+    display: block;
+  }
+
+  .footer-icon {
+    margin: 10px;
+  }
+}
